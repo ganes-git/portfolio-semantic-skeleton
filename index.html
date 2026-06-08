@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - HTML5 Semantic & Accessible Portfolio</title>
+  <meta name="description" content="Welcome to my accessible developer portfolio. Built using semantic HTML5 and CSS for optimal keyboard navigation and screen reader support.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Skip Link for Keyboard Users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header Section -->
+  <header>
+    <h1>Developer Portfolio</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content Area -->
+  <main id="main-content">
+    <section>
+      <h2>Welcome to My Space</h2>
+      <p>
+        Hi there! I am a passionate web developer focused on creating clean, semantic, and highly accessible websites.
+        This project demonstrates my commitment to building digital experiences that everyone can use and enjoy, including users with visual, auditory, motor, or cognitive disabilities.
+      </p>
+      <p>
+        Please navigate through this site using either your mouse or your keyboard (via the Tab key) to explore my about page, see my projects, or get in touch.
+      </p>
+    </section>
+
+    <!-- Semantic Sidebar -->
+    <aside aria-labelledby="sidebar-title">
+      <section>
+        <h3 id="sidebar-title">Fast Facts</h3>
+        <ul>
+          <li><strong>Specialty:</strong> Semantic HTML5 & Web Accessibility (WCAG 2.2)</li>
+          <li><strong>Goal:</strong> Perfect 100/100 Lighthouse scores</li>
+          <li><strong>Theme:</strong> Plain Vanilla CSS3 and clean design aesthetics</li>
+        </ul>
+      </section>
+    </aside>
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <p>&copy; <time id="copyright-year">2026</time> Ganesh. All rights reserved.</p>
+  </footer>
+
+  <!-- Link JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>

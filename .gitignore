@@ -1,0 +1,17 @@
+# Environment & secrets — NEVER commit these
+.env
+.env.*
+*.env
+secrets.js
+config.js
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# Node (if ever used)
+node_modules/

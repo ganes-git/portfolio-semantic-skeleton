@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects - HTML5 Semantic & Accessible Portfolio</title>
+  <meta name="description" content="Explore my projects featuring accessible design, semantic HTML structure, and keyboard-friendly widgets.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Skip Link for Keyboard Users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header Section -->
+  <header>
+    <h1>Developer Portfolio</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content Area -->
+  <main id="main-content">
+    <section aria-labelledby="projects-heading">
+      <h1 id="projects-heading">Selected Projects</h1>
+      <p>Here are some examples of projects built using semantic HTML5, clean styling, and strict WCAG accessibility principles.</p>
+      
+      <!-- Responsive Projects Grid -->
+      <div class="projects-grid">
+        
+        <!-- Project Card 1 -->
+        <article class="project-card">
+          <h2>Accessible E-Commerce</h2>
+          <p>An e-commerce landing page featuring accessible filters, screen-reader announced notifications, and keyboard trap-free modally dialogs.</p>
+          <figure>
+            <img src="https://placehold.co/400x300" alt="Wireframe preview of an e-commerce website showing accessible filters and product grids.">
+            <figcaption>Preview: Accessible E-Commerce Platform Layout</figcaption>
+          </figure>
+          <a href="#" class="btn-link">View Project Details</a>
+        </article>
+
+        <!-- Project Card 2 -->
+        <article class="project-card">
+          <h2>Semantic Blog Platform</h2>
+          <p>A simple blogging platform engineered around standard HTML heading structures, article cards, and skip navigation shortcuts.</p>
+          <figure>
+            <img src="https://placehold.co/400x300" alt="Wireframe of a clean blog layout with main articles and sidebar elements.">
+            <figcaption>Preview: Semantic Blog Structure</figcaption>
+          </figure>
+          <a href="#" class="btn-link">View Project Details</a>
+        </article>
+
+        <!-- Project Card 3 -->
+        <article class="project-card">
+          <h2>Keyboard-Navigable Dashboard</h2>
+          <p>A data-heavy dashboard with focus-trapped modal forms, aria-live updates, and fully accessible charts utilizing canvas and fallback text tables.</p>
+          <figure>
+            <img src="https://placehold.co/400x300" alt="Mockup of a dashboard showing keyboard flow paths across cards and data charts.">
+            <figcaption>Preview: Accessible Dashboard Design</figcaption>
+          </figure>
+          <a href="#" class="btn-link">View Project Details</a>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <p>&copy; <time id="copyright-year">2026</time> Ganesh. All rights reserved.</p>
+  </footer>
+
+  <!-- Link JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
