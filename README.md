@@ -1,5 +1,7 @@
 # portfolio-semantic-skeleton
 
+> **Note:** This project was developed as a task/project assigned during a Web Development Internship.
+
 ## 🔍 Project Overview
 This repository contains a personal developer portfolio designed to show semantic HTML5 layout and accessibility best practices. It comprises home, about, projects, and contact pages, styled with clean vanilla CSS and supported by simple JavaScript for dynamic page updates and form feedback.
 
