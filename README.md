@@ -24,7 +24,7 @@ portfolio-semantic-skeleton/
 ```
 
 ## 🚀 Live Demo
-🔗 **Live Site:** *(Will be updated after GitHub Pages deployment)*
+🔗 **Live Site:** [https://ganes-git.github.io/portfolio-semantic-skeleton/](https://ganes-git.github.io/portfolio-semantic-skeleton/)
 
 ## 🛠️ How to Run Locally
 To run this project locally, spin up a simple HTTP server using Python or similar:
